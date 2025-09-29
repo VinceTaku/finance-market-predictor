@@ -1,6 +1,6 @@
 # 📈 Financial Market Prediction (Streamlit Demo)
 
-An educational, end-to-end app that fetches stock prices, engineers technical features (SMA, RSI, MACD), trains a simple ML model (Logistic Regression or Random Forest) to predict the **next-day direction (Up/Down)**, and visualizes results — all in a Streamlit UI.
+An prototype testing, end-to-end app that fetches stock prices, engineers technical features (SMA, RSI, MACD), trains a simple ML model (Logistic Regression or Random Forest) to predict the **next-day direction (Up/Down)**, and visualizes results — all in a Streamlit UI.
 
 > **Not financial advice.** For learning and showcasing only.
 
@@ -62,6 +62,6 @@ Open the local URL that appears, e.g. http://localhost:8501
 ---
 
 ## ⚠️ Notes & Limits
-- This is a simple educational model. Real markets require far more features and risk controls.
+- This is a simple prototype model. Real markets require far more features and risk controls.
 - Not all tickers have ample history; increase the "years" slider if needed.
 - No API keys needed. `yfinance` scrapes Yahoo Finance data.
